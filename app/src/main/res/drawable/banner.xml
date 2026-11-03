@@ -1,0 +1,11 @@
+
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <bitmap
+            android:src="@drawable/jjp_karaoke_tv_banner_1920x1080"
+            android:gravity="fill"
+            android:filter="true" />
+    </item>
+
+</layer-list>
