@@ -37,3 +37,10 @@ A personal-use Android karaoke player starter for Android phones and Android TV.
 ## Notes
 - Personal use only; use media files you have the right to play.
 - No songs or copyrighted media are bundled.
+- ---
+
+## 📥 Official Release
+
+Download the official JJP Karaoke Player v1.0.0 here:
+
+[JJP Karaoke Player v1.0.0 — Official GitHub Release](https://github.com/jayniellanguido38-coder/JJP-Karaoke-Player/releases/tag/v1.0.0)
